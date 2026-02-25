@@ -1,0 +1,5 @@
+{
+  "name": "Mystic Tarot AI",
+  "description": "An immersive AI-powered Tarot reading application with 99% accuracy, featuring multiple deck styles, interactive shuffling, and detailed interpretations using Google Gemini.",
+  "requestFramePermissions": []
+}
